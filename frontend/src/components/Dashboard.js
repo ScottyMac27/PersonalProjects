@@ -377,7 +377,7 @@ const Dashboard = () => {
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="quick">Quick (< 30 min)</SelectItem>
+                        <SelectItem value="quick">Quick (&lt; 30 min)</SelectItem>
                         <SelectItem value="medium">Medium (30-60 min)</SelectItem>
                         <SelectItem value="long">Long (60+ min)</SelectItem>
                       </SelectContent>
